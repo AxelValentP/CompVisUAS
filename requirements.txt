@@ -1,0 +1,7 @@
+opencv-python
+deepface
+tf-keras
+tensorflow
+numpy
+scipy
+mtcnn
